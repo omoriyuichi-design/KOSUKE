@@ -1,0 +1,46 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#game {
+  display: grid;
+  grid-template-columns: repeat(10, 50px);
+  grid-gap: 2px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.cell {
+  width: 50px;
+  height: 50px;
+  border: 1px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.highlight {
+  background-color: gray;
+  color: white;
+}
+
+#controls {
+  margin-top: 30px;
+}
+
+input {
+  padding: 5px 10px;
+  font-size: 16px;
+  width: 250px;
+}
+button {
+  padding: 5px 10px;
+  font-size: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
